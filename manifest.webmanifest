@@ -1,0 +1,9 @@
+{
+  "name": "ALPINE \u2014 High Mountain Atlas",
+  "short_name": "ALPINE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1014",
+  "theme_color": "#0b1014",
+  "icons": []
+}

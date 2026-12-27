@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Mont Blanc",
+    "elevation": 4808,
+    "region": "France / Italy",
+    "lat": 45.8326,
+    "lon": 6.8652,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Dufourspitze",
+    "elevation": 4634,
+    "region": "Switzerland / Italy",
+    "lat": 45.9368,
+    "lon": 7.8668,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Nordend",
+    "elevation": 4609,
+    "region": "Switzerland / Italy",
+    "lat": 45.9395,
+    "lon": 7.8695,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Zumsteinspitze",
+    "elevation": 4563,
+    "region": "Switzerland / Italy",
+    "lat": 45.9272,
+    "lon": 7.8768,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Signalkuppe",
+    "elevation": 4554,
+    "region": "Switzerland / Italy",
+    "lat": 45.923,
+    "lon": 7.876,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Dom",
+    "elevation": 4545,
+    "region": "Switzerland",
+    "lat": 46.093,
+    "lon": 7.858,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Lyskamm East",
+    "elevation": 4527,
+    "region": "Switzerland / Italy",
+    "lat": 45.9235,
+    "lon": 7.832,
+    "grade": "AD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Lyskamm West",
+    "elevation": 4479,
+    "region": "Switzerland / Italy",
+    "lat": 45.922,
+    "lon": 7.82,
+    "grade": "AD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Weisshorn",
+    "elevation": 4506,
+    "region": "Switzerland",
+    "lat": 46.105,
+    "lon": 7.715,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Täschhorn",
+    "elevation": 4491,
+    "region": "Switzerland",
+    "lat": 46.088,
+    "lon": 7.86,
+    "grade": "D",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Matterhorn",
+    "elevation": 4478,
+    "region": "Switzerland / Italy",
+    "lat": 45.9763,
+    "lon": 7.6586,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Dent Blanche",
+    "elevation": 4357,
+    "region": "Switzerland",
+    "lat": 46.045,
+    "lon": 7.593,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Grand Combin",
+    "elevation": 4314,
+    "region": "Switzerland",
+    "lat": 45.936,
+    "lon": 7.298,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Finsteraarhorn",
+    "elevation": 4274,
+    "region": "Switzerland",
+    "lat": 46.537,
+    "lon": 8.126,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Zinalrothorn",
+    "elevation": 4221,
+    "region": "Switzerland",
+    "lat": 46.064,
+    "lon": 7.69,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Jungfrau",
+    "elevation": 4158,
+    "region": "Switzerland",
+    "lat": 46.536,
+    "lon": 7.962,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Mönch",
+    "elevation": 4110,
+    "region": "Switzerland",
+    "lat": 46.558,
+    "lon": 7.999,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Breithorn",
+    "elevation": 4164,
+    "region": "Switzerland / Italy",
+    "lat": 45.938,
+    "lon": 7.747,
+    "grade": "F",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Pollux",
+    "elevation": 4092,
+    "region": "Switzerland / Italy",
+    "lat": 45.928,
+    "lon": 7.783,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Castor",
+    "elevation": 4223,
+    "region": "Switzerland / Italy",
+    "lat": 45.922,
+    "lon": 7.785,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Piramide Vincent",
+    "elevation": 4215,
+    "region": "Italy",
+    "lat": 45.914,
+    "lon": 7.866,
+    "grade": "F",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Balmenhorn",
+    "elevation": 4167,
+    "region": "Italy",
+    "lat": 45.915,
+    "lon": 7.862,
+    "grade": "F",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Ludwigshöhe",
+    "elevation": 4341,
+    "region": "Switzerland / Italy",
+    "lat": 45.92,
+    "lon": 7.871,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Parrotspitze",
+    "elevation": 4432,
+    "region": "Switzerland / Italy",
+    "lat": 45.919,
+    "lon": 7.878,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Corno Nero",
+    "elevation": 4321,
+    "region": "Switzerland / Italy",
+    "lat": 45.918,
+    "lon": 7.884,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Lagginhorn",
+    "elevation": 4010,
+    "region": "Switzerland",
+    "lat": 46.158,
+    "lon": 8.012,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Weissmies",
+    "elevation": 4017,
+    "region": "Switzerland",
+    "lat": 46.128,
+    "lon": 8.012,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Allalinhorn",
+    "elevation": 4027,
+    "region": "Switzerland",
+    "lat": 46.046,
+    "lon": 7.9,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Strahlhorn",
+    "elevation": 4190,
+    "region": "Switzerland",
+    "lat": 46.0,
+    "lon": 7.889,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Rimpfischhorn",
+    "elevation": 4199,
+    "region": "Switzerland",
+    "lat": 46.023,
+    "lon": 7.876,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Alphubel",
+    "elevation": 4206,
+    "region": "Switzerland",
+    "lat": 46.065,
+    "lon": 7.852,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Bishorn",
+    "elevation": 4153,
+    "region": "Switzerland",
+    "lat": 46.128,
+    "lon": 7.71,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Ober Gabelhorn",
+    "elevation": 4063,
+    "region": "Switzerland",
+    "lat": 46.047,
+    "lon": 7.678,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Aiguille Verte",
+    "elevation": 4122,
+    "region": "France",
+    "lat": 45.936,
+    "lon": 6.971,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Aiguille de Bionnassay",
+    "elevation": 4052,
+    "region": "France / Italy",
+    "lat": 45.837,
+    "lon": 6.815,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Dôme du Goûter",
+    "elevation": 4304,
+    "region": "France",
+    "lat": 45.85,
+    "lon": 6.837,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Mont Maudit",
+    "elevation": 4465,
+    "region": "France / Italy",
+    "lat": 45.844,
+    "lon": 6.879,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Mont Blanc du Tacul",
+    "elevation": 4248,
+    "region": "France",
+    "lat": 45.852,
+    "lon": 6.887,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Dent du Géant",
+    "elevation": 4013,
+    "region": "France / Italy",
+    "lat": 45.855,
+    "lon": 6.923,
+    "grade": "D",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Grandes Jorasses (Walker)",
+    "elevation": 4208,
+    "region": "France / Italy",
+    "lat": 45.877,
+    "lon": 6.982,
+    "grade": "D",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Barre des Écrins",
+    "elevation": 4102,
+    "region": "France",
+    "lat": 44.922,
+    "lon": 6.358,
+    "grade": "PD+",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Dôme de Neige des Écrins",
+    "elevation": 4015,
+    "region": "France",
+    "lat": 44.919,
+    "lon": 6.36,
+    "grade": "PD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Grand Paradis",
+    "elevation": 4061,
+    "region": "Italy",
+    "lat": 45.516,
+    "lon": 7.273,
+    "grade": "F",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Piz Bernina",
+    "elevation": 4049,
+    "region": "Switzerland",
+    "lat": 46.382,
+    "lon": 9.908,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Aletschhorn",
+    "elevation": 4193,
+    "region": "Switzerland",
+    "lat": 46.493,
+    "lon": 7.991,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Schreckhorn",
+    "elevation": 4078,
+    "region": "Switzerland",
+    "lat": 46.593,
+    "lon": 8.118,
+    "grade": "D",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Gross Fiescherhorn",
+    "elevation": 4049,
+    "region": "Switzerland",
+    "lat": 46.548,
+    "lon": 8.075,
+    "grade": "AD",
+    "route": "Normal route",
+    "verified": false
+  },
+  {
+    "name": "Lauteraarhorn",
+    "elevation": 4042,
+    "region": "Switzerland",
+    "lat": 46.575,
+    "lon": 8.13,
+    "grade": "D",
+    "route": "Normal route",
+    "verified": false
+  }
+]
